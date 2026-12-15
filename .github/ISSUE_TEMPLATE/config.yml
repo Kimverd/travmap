@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Website contact form
+    url: https://travmap.org/contact-us
+    about: For account or content questions that are not bugs.
