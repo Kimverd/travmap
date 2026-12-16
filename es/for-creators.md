@@ -19,8 +19,15 @@ En YouTube te encuentran por casualidad. En TravMap.org te encuentran a propósi
 ## Tu perfil
 Cada creador tiene un perfil con todas sus rutas y vídeos. Los seguidores ven tus rutas nuevas a medida que las publicas.
 
+## El mapa de tu canal
+Un canal con al menos tres rutas en el sitio ya tiene mapa: todos sus vídeos en un mapa (el mismo que https://travmap.org/map, con la lista de tarjetas de rutas) y un mapa por cada país donde el canal también tiene al menos tres rutas. No hace falta vincular el canal para que el mapa exista. Ejemplo: https://travmap.org/es/creators/touropia/.
+
+**Vincular el canal** a tu cuenta (desde el [formulario de contacto](https://travmap.org/contact-us)) pone el banner, el avatar y la descripción del canal en tu perfil y en el mapa del canal, y añade un enlace del mapa a tu perfil. Las rutas del canal que aún no están en tu cuenta se pueden pasar a ella tras una revisión. En los ajustes del perfil puedes elegir un color de perfil; con el canal vinculado, también colorea la cabecera del mapa del canal y tu tarjeta en el catálogo de canales.
+
+El mapa del canal y tu mapa personal de viajes son páginas distintas: el del canal muestra las rutas del canal; el personal, las rutas publicadas de tu cuenta. Vincular no las fusiona.
+
 ## Tu mapa personal de viajes
-Cada ruta que publicas colorea su país en tu mapa mundial (`travmap.org/profile/{id}/map`), con contadores de países, continentes, rutas, kilómetros y tiempo de vídeo. Cuantas más publicas, más se llena el mundo. Ejemplo: https://travmap.org/profile/43/map
+Cada ruta que publicas colorea su país en tu mapa mundial (`travmap.org/profile/{id}/map`), con contadores de países, continentes, rutas, kilómetros y tiempo de vídeo. Cuantas más publicas, más se llena el mundo. Aparece en los buscadores cuando la cuenta tiene cinco rutas publicadas. Ejemplo: https://travmap.org/profile/43/map
 
 ## ¿Puedo añadir el vídeo de otra persona?
 Sí. Cualquier usuario registrado puede añadir un vídeo de viaje que haya encontrado, y se atribuye a su autor real.

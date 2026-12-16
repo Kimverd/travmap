@@ -19,8 +19,15 @@ On YouTube you get found by accident. On TravMap.org you get found on purpose: p
 ## Your profile
 Every creator has a profile with all routes and videos. Followers see your new routes as you publish them.
 
+## Your channel map
+A channel with at least three routes on the site already has a map: all of its videos on one map (the same map as https://travmap.org/map, with a list of route cards), plus a map for each country where the channel also has at least three routes. Linking the channel is not required for the map to exist. Example: https://travmap.org/creators/touropia/ (also `/ru/creators/…` and `/es/creators/…`).
+
+**Linking the channel** to your account (through the [contact form](https://travmap.org/contact-us)) puts the channel banner, avatar and description on your profile and on the channel map, and adds a link from the map to your profile. Routes of the channel that are not on your account yet can be moved to it after a review. In your profile settings you can choose a profile colour; once the channel is linked, it also colours the channel map header and your card in the channel catalogue.
+
+The channel map and your personal travel map are different pages: the channel map shows the channel's routes, the personal map shows your account's published routes. Linking does not merge them.
+
 ## Your personal travel map
-Every route you publish paints its country on your personal world map (`travmap.org/profile/{id}/map`), with counters for countries, continents, routes, kilometres and video time. The more you publish, the more of the world fills in. Example: https://travmap.org/profile/43/map
+Every route you publish paints its country on your personal world map (`travmap.org/profile/{id}/map`), with counters for countries, continents, routes, kilometres and video time. The more you publish, the more of the world fills in. It appears in search once the account has five published routes. Example: https://travmap.org/profile/43/map
 
 ## Can I add someone else's video?
 Yes. Any registered user can add a travel video they found, and the video is credited to its real author.
