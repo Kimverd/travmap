@@ -40,3 +40,9 @@ A short 2–3 sentence description of a route and its video. It helps people and
 
 **Is there a feed?**
 Yes: a community feed with updates and new content from the travelers you follow. Videos are not ranked by a recommendation algorithm; search is by place.
+
+**Can AI create a route from my video?**
+Yes, a draft. In the new route form paste a YouTube link and press “Fill in with AI”. In 1–3 minutes AI fills in the points, title, description and tags. You check and correct them, then save the route yourself: nothing is published automatically. It is free for registered users, up to 5 videos in 24 hours. Rutube and Vimeo are not supported by AI yet.
+
+**Why did AI find few places in my video?**
+AI gets places from speech, the title, the description and chapters, not from the picture. If nobody speaks in the video and the places are not listed in the description, there is almost nothing to work with, and the draft may have only one point. To get more, list the places with timestamps in the YouTube description before you start, or add the missing points by hand.

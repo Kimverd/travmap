@@ -40,3 +40,9 @@ Una descripción breve de 2–3 frases de la ruta y su vídeo. Ayuda a las perso
 
 **¿Hay un feed?**
 Sí: la sección «Novedades» del menú, un feed de la comunidad con actualizaciones y contenido nuevo de los viajeros a los que sigues. Los vídeos no se ordenan con un algoritmo de recomendación; la búsqueda es por lugar.
+
+**¿Puede la IA crear una ruta a partir de mi vídeo?**
+Sí, un borrador. En el formulario de nueva ruta pega un enlace de YouTube y pulsa «Rellenar con IA». En 1–3 minutos la IA rellena los puntos, el título, la descripción y las etiquetas. Tú los revisas, los corriges y guardas la ruta: no se publica nada automáticamente. Es gratis para usuarios registrados, hasta 5 vídeos en 24 horas. La IA todavía no funciona con Rutube ni Vimeo.
+
+**¿Por qué la IA encontró pocos lugares en mi vídeo?**
+La IA conoce los lugares por la voz, el título, la descripción y los capítulos, no por la imagen. Si nadie habla en el vídeo y los lugares no están en la descripción, casi no tiene en qué apoyarse y el borrador puede tener un solo punto. Para obtener más, enumera los lugares con marcas de tiempo en la descripción de YouTube antes de empezar, o añade a mano los puntos que falten.

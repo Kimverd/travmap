@@ -14,6 +14,7 @@ En YouTube te encuentran por casualidad. En TravMap.org te encuentran a propósi
 
 ## Cómo añadir una ruta
 - **Inicio rápido (menos de un minuto).** Elige un punto en el mapa y pega el enlace de un vídeo de YouTube, Rutube o Vimeo. El título, la descripción, la duración y la miniatura se cargan solos.
+- **Borrador con IA (1–3 minutos).** Pega un enlace de YouTube en el formulario de nueva ruta y pulsa «Rellenar con IA». La IA rellena los puntos, el título, la descripción y las etiquetas; tú revisas, corriges y guardas.
 - **Ruta detallada.** Reconstruye tu viaje punto por punto, describe cada lugar y marca los rincones ocultos. También puedes importar coordenadas desde un archivo GPX, CSV o JSON.
 
 ## Tu perfil
@@ -38,5 +39,11 @@ Si alguien añadió tu vídeo sin tu permiso, escríbenos desde el [formulario d
 ## ¿Qué plataformas se admiten?
 YouTube, Rutube y Vimeo. La lista puede crecer.
 
-## Agente de IA
-Estamos desarrollando un agente de IA que crea un borrador de ruta a partir de tu vídeo. Más en la [hoja de ruta](ROADMAP.md).
+## Borrador de ruta con IA
+Pega un enlace de YouTube en el formulario de nueva ruta y pulsa «Rellenar con IA»: en 1–3 minutos tendrás un borrador con puntos en el mapa, título, descripción y etiquetas.
+
+- **Tú decides.** La IA se equivoca, así que revisa el borrador. Los puntos dudosos están marcados. No se publica nada hasta que guardes la ruta.
+- **En qué se apoya.** En la voz, el título, la descripción y los capítulos, no en la imagen. Funciona mejor si hablas de los lugares o los enumeras en la descripción. En un paseo solo con música tendrás que añadir la mayoría de los puntos a mano.
+- **Límites.** Gratis para usuarios registrados, hasta 5 vídeos en 24 horas. Por ahora solo YouTube.
+
+Lo que viene después está en la [hoja de ruta](ROADMAP.md).

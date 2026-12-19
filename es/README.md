@@ -26,6 +26,7 @@ TravMap.org fue fundado por Vladimir Volkov. El contenido lo crea la comunidad d
 - **Ver el mapa personal de viajes de un autor.** Cada ruta publicada colorea su país en el mapa mundial del autor, con contadores de países, continentes, rutas, kilómetros y tiempo de vídeo. Ejemplo: https://travmap.org/profile/43/map
 - **Publicar tus propias rutas.** Tras registrarte, crea una ruta en el mapa y añade vídeos (YouTube, Vimeo, Rutube).
 - **Planificar un viaje.** Consejos prácticos y un breve resumen con IA en la página de cada ruta.
+- **Obtener un borrador de ruta a partir de tu vídeo.** Pega un enlace de YouTube y la IA propone los puntos, el título y la descripción. Tú revisas y publicas. Funciona mejor con vídeos narrados.
 - **Dibujar rutas.** Por carretera, a pie, en línea recta y por ríos, además de importar coordenadas desde GPX, CSV o JSON.
 - **Grupos** (en desarrollo): crea grupos, conecta con viajeros afines y comparte tus recorridos.
 - **Usarlo en tu idioma.** Español, inglés y ruso.

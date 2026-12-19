@@ -14,6 +14,7 @@ On YouTube you get found by accident. On TravMap.org you get found on purpose: p
 
 ## How to add a route
 - **Quick start (under a minute).** Choose a point on the map, paste a video link from YouTube, Rutube or Vimeo. Title, description, duration and thumbnail are pulled automatically.
+- **Draft by AI (1–3 minutes).** Paste a YouTube link in the new route form and press "Fill in with AI". AI fills in the points, title, description and tags; you check, correct and save.
 - **Detailed route.** Recreate your journey point by point, add descriptions for each place, mark hidden spots. You can also import coordinates from a GPX, CSV or JSON file.
 
 ## Your profile
@@ -38,5 +39,11 @@ If your video was added by another user without your permission, contact us thro
 ## Which platforms are supported?
 YouTube, Rutube and Vimeo. The list may grow.
 
-## AI agent
-We are building an AI agent that creates a draft route from your video. See the [roadmap](../ROADMAP.md).
+## Draft route by AI
+Paste a YouTube link in the new route form and press "Fill in with AI": in 1–3 minutes you get a draft with points on the map, a title, a description and tags.
+
+- **You stay in control.** AI makes mistakes, so check the draft. Points it is unsure about are marked. Nothing is published until you save the route.
+- **What it works from.** Speech, the title, the description and chapters, not the picture. It works best when you talk about the places or list them in the description. For a walk with music only, you will add most points by hand.
+- **Limits.** Free for registered users, up to 5 videos in 24 hours. YouTube only for now.
+
+What comes next is in the [roadmap](../ROADMAP.md).
